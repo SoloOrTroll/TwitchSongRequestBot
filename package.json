@@ -1,0 +1,14 @@
+{
+  "name": "stream-jukebox",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hosted Twitch song request bot with Twitch OAuth, Spotify OAuth, and EventSub webhooks.",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  }
+}

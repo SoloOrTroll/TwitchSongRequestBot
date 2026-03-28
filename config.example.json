@@ -1,0 +1,28 @@
+{
+  "twitch": {
+    "username": "friend_bot_or_streamer_username",
+    "token": "oauth:paste_friend_token_here",
+    "channel": "friend_channel_name"
+  },
+  "rewardId": "",
+  "debug": false,
+  "commands": {
+    "search": [
+      "spogo",
+      "search",
+      "track",
+      "{query}"
+    ],
+    "queue": [
+      "spogo",
+      "queue",
+      "add",
+      "{query}"
+    ]
+  },
+  "messages": {
+    "queued": "@{user} Queued: {result}",
+    "notFound": "@{user} I couldn't find a Spotify match for \"{query}\".",
+    "failed": "@{user} I couldn't queue that song right now."
+  }
+}
